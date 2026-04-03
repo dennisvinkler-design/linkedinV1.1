@@ -1,9 +1,4 @@
 {
-<<<<<<< HEAD
-  "dependencies": {
-    "multer": "^1.4.5-lts.1",
-    "node-cache": "^5.1.2"
-=======
   "name": "linkedin-post-generator",
   "version": "1.0.0",
   "description": "Automated LinkedIn post generation system with personalized strategies",
@@ -20,8 +15,11 @@
   "keywords": ["linkedin", "automation", "content-generation", "social-media"],
   "author": "",
   "license": "MIT",
+  "dependencies": {
+    "multer": "^1.4.5-lts.1",
+    "node-cache": "^5.1.2"
+  },
   "devDependencies": {
     "concurrently": "^8.2.2"
->>>>>>> 5fc43c1ec4ce3f2eec43bb8b6ec91e2f27845a0a
   }
 }
